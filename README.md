@@ -126,3 +126,7 @@ vscinemas-skill/
 ├── install.sh        # 安裝腳本
 └── README.md
 ```
+
+## 授權
+
+[MIT](LICENSE)
